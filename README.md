@@ -1,3 +1,5 @@
+![Form Select Chosen](docs/images/banner.svg)
+
 # experius/module-formselectchosen
 
 ## Business value / Commercial overview

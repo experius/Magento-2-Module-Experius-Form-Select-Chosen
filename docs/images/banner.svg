@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Form Select Chosen — jQuery Chosen for Magento Admin select and multiselect form fields.">
+  <title>Form Select Chosen</title>
+  <rect x="0" y="0" width="1280" height="320" rx="24" fill="#E3E3D6"/>
+  <g font-family="'NB International Pro', Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#0F0F10">
+    <text x="72" y="104" font-family="'DM Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" letter-spacing="2.4" fill="#0F0F10" fill-opacity="0.64">EXPERIUS · MAGENTO 2 MODULE</text>
+    <text x="72" y="182" font-size="64" font-weight="700" letter-spacing="-1.28">Form Select Chosen</text>
+    <text x="72" y="236" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#0F0F10" fill-opacity="0.64">jQuery Chosen for Magento Admin select and multiselect form fields.</text>
+  </g>
+  <g transform="translate(1000 64)">
+    <rect x="0" y="0" width="192" height="192" rx="24" fill="#FFFFFF" stroke="#0F0F10" stroke-opacity="0.1" stroke-width="1.5"/>
+    <g fill="none" stroke="#0F0F10" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M48 56 L144 56 Q152 56 152 64 L152 108 Q152 116 144 116 L48 116 Q40 116 40 108 L40 64 Q40 56 48 56 Z"/>
+      <path d="M60 76 L132 76" stroke-opacity="0.64"/>
+      <path d="M60 92 L100 92" stroke-opacity="0.38"/>
+      <path d="M84 128 L96 140 L108 128"/>
+    </g>
+  </g>
+</svg>
